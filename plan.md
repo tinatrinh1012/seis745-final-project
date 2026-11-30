@@ -1,9 +1,10 @@
 # Project Plan
 
-- Collect and store data in S3 as appropriate type (CSV, JSON, etc.)
-- Or fetch data directly in Databricks and store them in Catalog volume
+- ~~Collect and store data in S3 as appropriate type (CSV, JSON, etc.)~~
+- Fetch data directly in Databricks and store them in Catalog volume (`2026_qtrly_singlefile`)
+    - still need to fetch other years
 - Data preparation and analysis using Spark on Databricks
-    - Use Databricks job to read files from S3 and process them with Spark
+    - ~~Use Databricks and Spark to read data from Catalog tables as data frame~~
     - Preparation: EDA like, explore and clean the dataset, any transformations needed
     - Analysis: query and analyze the data to answer 5 real world questions, or find 5 useful insights
     - Basic visualizations about the insights (Databricks visualizations, Excel, etc.)
@@ -16,3 +17,9 @@
     - Visualizations approach, describe 2 or more visualizations, and any challenges
     - Overall reflection (challenges overcome, learnings, how things went, what would do different next time)
 
+# References
+- [Downloadable Data Files](https://www.bls.gov/cew/downloadable-data-files.htm)
+- [QuarterlyField layouts](https://www.bls.gov/cew/about-data/downloadable-file-layouts/quarterly/naics-based-quarterly-layout.htm)
+- [Aggregation Level Codes](https://www.bls.gov/cew/classifications/aggregation/agg-level-titles.htm)
+- [Industry Codes and Titles](https://www.bls.gov/cew/classifications/industry/industry-titles.htm)
+- [Area Codes and Titles](https://www.bls.gov/cew/classifications/areas/qcew-area-titles.htm)
