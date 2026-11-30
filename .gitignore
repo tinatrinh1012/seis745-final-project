@@ -1,3 +1,4 @@
 .databricks
+*.csv
 /Data Collection Samples*
 /Download Vocareum*

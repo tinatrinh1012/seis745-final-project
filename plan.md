@@ -1,8 +1,9 @@
 # Project Plan
 
 - ~~Collect and store data in S3 as appropriate type (CSV, JSON, etc.)~~
-- Fetch data directly in Databricks and store them in Catalog volume (`2026_qtrly_singlefile`)
-    - still need to fetch other years
+- Fetch data directly in Databricks and store them in Catalog volume
+    - ~~fetched 5 years of data, eg. `2022_qtrly` (total 1.21 GB and 61,430,227 rows) ~~
+    - should I fetch more years to meet 2 GB?
 - Data preparation and analysis using Spark on Databricks
     - ~~Use Databricks and Spark to read data from Catalog tables as data frame~~
     - Preparation: EDA like, explore and clean the dataset, any transformations needed
