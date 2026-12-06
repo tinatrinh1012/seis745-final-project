@@ -6,7 +6,7 @@
     - should I fetch more years to meet 2 GB?
 - Data preparation and analysis using Spark on Databricks
     - ~~Use Databricks and Spark to read data from Catalog tables as data frame~~
-    - Preparation: EDA like, explore and clean the dataset, any transformations needed
+    - ~~Preparation: EDA like, explore and clean the dataset, any transformations needed~~
     - Analysis: query and analyze the data to answer 5 real world questions, or find 5 useful insights
     - Basic visualizations about the insights (Databricks visualizations, Excel, etc.)
 - Submit source code (Databricks Spark code) and visualization screenshots
