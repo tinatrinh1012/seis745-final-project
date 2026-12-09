@@ -4,19 +4,18 @@
 - Fetch data directly in Databricks and store them in Catalog volume
     - ~~fetched 5 years of data, eg. `2022_qtrly` (total 1.21 GB and 61,430,227 rows) ~~
     - should I fetch more years to meet 2 GB?
-- Data preparation and analysis using Spark on Databricks
+- ~~Data preparation and analysis using Spark on Databricks~~
     - ~~Use Databricks and Spark to read data from Catalog tables as data frame~~
     - ~~Preparation: EDA like, explore and clean the dataset, any transformations needed~~
-    - Analysis: query and analyze the data to answer 5 real world questions, or find 5 useful insights
+    - ~~Analysis: query and analyze the data to answer 3 real world questions, or find 3 useful insights~~
         - ~~Quarterly establishment (national, state, by industry)~~
         - ~~Employment level trends (national, state, by industry)~~
-        - Average weekly wage (national, state, by industry)
-    - Potential Analysis Questions
-        - How have employment and wages changed across different industries over the past 5 years?
-        - How have employment and wages compared between different states?
-        - How have employment and wages changed overall across the country?
-        - Any notable trends in specific industries or states?
-    - Basic visualizations about the insights (Databricks visualizations, Excel, etc.)
+        - ~~Average weekly wage (national, state, by industry)~~
+    - ~~Answer 3 analysis questions or find 3 useful insights~~
+        - ~~How have employment and wages changed across different industries over the past 5 years?~~
+        - ~~How have employment and wages compared between different states?~~
+        - ~~How have employment and wages changed overall across the country?~~
+    - ~~Basic visualizations about the insights (Databricks visualizations, Excel, etc.)~~
 - Submit source code (Databricks Spark code) and visualization screenshots
 - Submit a paper: 2 to 4 pages, double-spaced, 12pt font, documenting:
     - Dataset description, what interested you
