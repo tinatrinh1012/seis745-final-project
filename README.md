@@ -1,5 +1,12 @@
 # Quarterly Census of Employment and Wages - SEIS 745 Final Project
 
+## References
+- [Downloadable Data Files](https://www.bls.gov/cew/downloadable-data-files.htm)
+- [Quarterly Field layouts](https://www.bls.gov/cew/about-data/downloadable-file-layouts/quarterly/naics-based-quarterly-layout.htm)
+- [Aggregation Level Codes](https://www.bls.gov/cew/classifications/aggregation/agg-level-titles.htm)
+- [Industry Codes and Titles](https://www.bls.gov/cew/classifications/industry/industry-titles.htm)
+- [Area Codes and Titles](https://www.bls.gov/cew/classifications/areas/qcew-area-titles.htm)
+
 ## Dataset description, what interested you
 I used the U.S. Bureau of Labor Statistics’ [Quarterly Census of Employment and Wages (QCEW)](https://www.bls.gov/cew/downloadable-data-files.htm), which provides quarterly data on employment, wages, and establishments across industries and geographic areas. Using QCEW data from 2022 Q1 through 2026 Q2, I compared trends nationally, across states, and among industries. I focused on three measures—establishments, employment level, and average weekly wage—to see where growth and higher wages were concentrated.
 
